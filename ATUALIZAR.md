@@ -19,7 +19,7 @@ Se falhar, clique nele e leia as linhas acima de `Error:` no log.
 
 ## Confirmar que o site é a versão nova
 Abra o site, carregue em Ctrl+U (ver código) e procure `smartstudy-versao`.
-Versão actual: `2026-10-27-b`. Se vir outra, o site ainda tem uma versão antiga: faça Ctrl+F5.
+Versão actual: `2026-11-30-cursos`. Se vir outra, o site ainda tem uma versão antiga: faça Ctrl+F5.
 
 ## Se estragou alguma coisa
 No Vercel, em **Deployments**, escolha um deploy antigo que funcionava > ⋯ > **Promote to Production** (ou Instant Rollback).
