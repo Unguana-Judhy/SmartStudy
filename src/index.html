@@ -1,7 +1,7 @@
 
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>SmartStudy</title>
-<meta name="smartstudy-versao" content="2026-11-30-cursos">
+<meta name="smartstudy-versao" content="2026-12-27-uem">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -544,7 +544,7 @@ function authShell(card){
   <aside class="auth-side">
     <div style="max-width:440px;">
       <h1>Organize os seus estudos com inteligência.</h1>
-      <p>Acompanhe disciplinas, horários, materiais e planeie o seu sucesso académico num único espaço.</p>
+      <p>Feito para Engenharia Electrónica da UEM: disciplinas, precedências, horários, materiais e plano de estudo num único espaço.</p>
     </div>
   </aside>
 </div>`;
@@ -571,20 +571,20 @@ function pgNeedConfig(){
 function pgLoading(){return authShell(`<div class="card"><div class="sub" role="status">A carregar…</div></div>`)}
 /* Cursos disponíveis: o estudante apenas escolhe; não se criam nem alteram cursos. Cada disciplina: [nome, semestre, precedentes, 'todas até ao semestre N']. */
 const CR_DEF=4; /* créditos por omissão: o PDF do plano não indica créditos; o estudante pode ajustar cada disciplina */
-const CURSOS=[{id:'eng-electronica',name:'Licenciatura em Engenharia Electrónica',uni:'Universidade Eduardo Mondlane',nsem:9,plan:[["Análise Matemática I",1,[],0],["Física I",1,[],0],["Álgebra Linear e Geometria Analítica",1,[],0],["Introdução à Engenharia",1,[],0],["Oficinas Gerais",1,[],0],["Inglês I",1,[],0],["Técnicas de Comunicação",1,[],0],["Análise Matemática II",2,[],0],["Física II",2,[],0],["Informática",2,[],0],["Desenho Assistido Por Computador",2,[],0],["Oficinas de Electricidade",2,[],0],["Inglês II",2,[],0],["Metodologia de Investigação",2,[],0],["Análise Matemática III",3,["Análise Matemática II"],0],["Probabilidades e Métodos Estatísticos",3,[],0],["Teoria de Circuitos",3,["Análise Matemática II"],0],["Electrónica Básica",3,["Física II"],0],["Tecnologia Materiais Electrónicos",3,[],0],["Instrumentação e Medidas",3,[],0],["Métodos Numéricos",4,[],0],["Electrónica Digital I",4,["Electrónica Básica"],0],["Electrotecnia Teórica",4,["Teoria de Circuitos"],0],["Electrónica Analógica I",4,["Electrónica Básica"],0],["Instalações Eléctricas Em Edifícios",4,["Oficinas de Electricidade"],0],["Teoria de Sistemas e Sinais",4,["Análise Matemática III"],0],["Electrónica Digital II",5,["Electrónica Digital I"],0],["Controle Automático I",5,["Teoria de Sistemas e Sinais"],0],["Máquinas Eléctricas",5,["Electrotecnia Teórica"],0],["Electrónica Analógica II",5,["Electrónica Analógica I"],0],["Instalações Electrónicas",5,[],0],["Processamento de Informação",5,["Teoria de Sistemas e Sinais"],0],["Controle Automático II",6,["Controle Automático I"],0],["Investigação Operacional",6,[],0],["Sistemas de Comunicação",6,[],0],["Ondas e Linhas de Transmissão",6,["Electrotecnia Teórica"],0],["Tecnologia de Construções Electrónicas e Manutenção",6,["Electrónica Básica"],0],["Gestão Empresarial",6,[],0],["Programação",7,[],0],["Comunicações Sem Fio",7,["Sistemas de Comunicação"],0],["Sistemas Telefónicos",7,[],0],["Antenas e Propagação de Ondas",7,["Ondas e Linhas de Transmissão"],0],["Controle e Supervisão de Sistemas Industriais",7,["Electrónica Digital II"],0],["Avaliação Económica de Projectos",7,["Gestão Empresarial"],0],["Sistemas de Computadores",8,[],0],["Sistemas de Rádio e Televisão",8,["Sistemas de Comunicação"],0],["Telecomunicações por Micro-ondas",8,["Antenas e Propagação de Ondas"],0],["Segurança, Saúde e Ambiente",8,[],6],["Projecto de Curso",8,["Controle Automático II","Comunicações Sem Fio","Antenas e Propagação de Ondas"],0],["Estágio Profissional",9,[],8],["Trabalho de Licenciatura",9,[],8]]}];
+const CURSOS=[{id:'eng-electronica',name:'Licenciatura em Engenharia Electrónica',uni:'Universidade Eduardo Mondlane (UEM)',nsem:9,plan:[["Análise Matemática I",1,[],0],["Física I",1,[],0],["Álgebra Linear e Geometria Analítica",1,[],0],["Introdução à Engenharia",1,[],0],["Oficinas Gerais",1,[],0],["Inglês I",1,[],0],["Técnicas de Comunicação",1,[],0],["Análise Matemática II",2,[],0],["Física II",2,[],0],["Informática",2,[],0],["Desenho Assistido Por Computador",2,[],0],["Oficinas de Electricidade",2,[],0],["Inglês II",2,[],0],["Metodologia de Investigação",2,[],0],["Análise Matemática III",3,["Análise Matemática II"],0],["Probabilidades e Métodos Estatísticos",3,[],0],["Teoria de Circuitos",3,["Análise Matemática II"],0],["Electrónica Básica",3,["Física II"],0],["Tecnologia Materiais Electrónicos",3,[],0],["Instrumentação e Medidas",3,[],0],["Métodos Numéricos",4,[],0],["Electrónica Digital I",4,["Electrónica Básica"],0],["Electrotecnia Teórica",4,["Teoria de Circuitos"],0],["Electrónica Analógica I",4,["Electrónica Básica"],0],["Instalações Eléctricas Em Edifícios",4,["Oficinas de Electricidade"],0],["Teoria de Sistemas e Sinais",4,["Análise Matemática III"],0],["Electrónica Digital II",5,["Electrónica Digital I"],0],["Controle Automático I",5,["Teoria de Sistemas e Sinais"],0],["Máquinas Eléctricas",5,["Electrotecnia Teórica"],0],["Electrónica Analógica II",5,["Electrónica Analógica I"],0],["Instalações Electrónicas",5,[],0],["Processamento de Informação",5,["Teoria de Sistemas e Sinais"],0],["Controle Automático II",6,["Controle Automático I"],0],["Investigação Operacional",6,[],0],["Sistemas de Comunicação",6,[],0],["Ondas e Linhas de Transmissão",6,["Electrotecnia Teórica"],0],["Tecnologia de Construções Electrónicas e Manutenção",6,["Electrónica Básica"],0],["Gestão Empresarial",6,[],0],["Programação",7,[],0],["Comunicações Sem Fio",7,["Sistemas de Comunicação"],0],["Sistemas Telefónicos",7,[],0],["Antenas e Propagação de Ondas",7,["Ondas e Linhas de Transmissão"],0],["Controle e Supervisão de Sistemas Industriais",7,["Electrónica Digital II"],0],["Avaliação Económica de Projectos",7,["Gestão Empresarial"],0],["Sistemas de Computadores",8,[],0],["Sistemas de Rádio e Televisão",8,["Sistemas de Comunicação"],0],["Telecomunicações por Micro-ondas",8,["Antenas e Propagação de Ondas"],0],["Segurança, Saúde e Ambiente",8,[],6],["Projecto de Curso",8,["Controle Automático II","Comunicações Sem Fio","Antenas e Propagação de Ondas"],0],["Estágio Profissional",9,[],8],["Trabalho de Licenciatura",9,[],8]]}];
 const cursoById=id=>CURSOS.find(c=>c.id===id);
+const CURSO=CURSOS[0]; /* a app é só para Engenharia Electrónica da UEM */
 function seedCourse(c){const ids={};state.subjects=c.plan.map(([n,sv,,u])=>{const id=uid();ids[n]=id;return {id,name:n,sem:sv,cr:CR_DEF,dif:3,until:u||0,pre:[]}});
   c.plan.forEach(([n,,pre])=>{const o=state.subjects.find(x=>x.id===ids[n]);o.pre=pre.map(p=>ids[p]).filter(Boolean)})}
 function pgSetup(){
   const u=ui.setup;
   const opt=(n,sel)=>[...Array(n)].map((_,i)=>`<option value="${i+1}" ${i+1===sel?'selected':''}>${i+1}º semestre</option>`).join('');
-  const c=cursoById(u.courseId),n=c?c.nsem:0;
+  const c=CURSO,n=c.nsem;
   return authShell(`<form class="card" data-form="setup" style="display:flex;flex-direction:column;gap:14px">
-    <div><h2>Quase lá</h2><div class="sub">Escolha o seu curso. As disciplinas e as precedências são carregadas automaticamente.</div></div>
+    <div><h2>Quase lá</h2><div class="sub">Confirme o seu nome e o semestre em que está. As disciplinas e as precedências são carregadas automaticamente.</div></div>
     <div class="field"><label for="s-n">O seu nome</label><div class="inp"><input id="s-n" data-model="setup.name" value="${esc(u.name)}" placeholder="Nome completo" required></div></div>
-    <div class="field"><label for="s-c">O seu curso</label><div class="inp"><select id="s-c" data-model="setup.courseId" required><option value="" ${c?'':'selected'} disabled>Escolha o curso…</option>${CURSOS.map(k=>`<option value="${k.id}" ${u.courseId===k.id?'selected':''}>${esc(k.name)}</option>`).join('')}</select></div></div>
-    ${c?`<div class="small muted">${esc(c.uni)} · ${c.nsem} semestres · ${c.plan.length} disciplinas</div>`:''}
-    <div class="field"><label for="s-s">Semestre actual</label><div class="inp"><select id="s-s" data-model="setup.cur" ${c?'':'disabled'}>${c?opt(n,u.cur):'<option>Escolha primeiro o curso</option>'}</select></div></div>
+    <div class="ro"><div class="muted small">Curso</div><b>${esc(c.name)}</b><div class="muted small">${esc(c.uni)} · ${c.nsem} semestres · ${c.plan.length} disciplinas</div></div>
+    <div class="field"><label for="s-s">Semestre actual</label><div class="inp"><select id="s-s" data-model="setup.cur">${opt(n,Math.min(u.cur||1,n))}</select></div></div>
     <button class="btn block" type="submit">Começar</button>
     <p class="small muted" style="text-align:center;margin:0">Conta: ${esc(SESSION||'')} · <button type="button" class="link" data-act="logout">Terminar sessão</button></p>
   </form>`);
@@ -1201,10 +1201,9 @@ document.addEventListener('input',e=>{if(e.target.dataset&&e.target.dataset.chan
 document.addEventListener('submit',e=>{
   if(e.target.dataset&&e.target.dataset.form==='auth'){e.preventDefault();doAuth();return}
   if(!e.target.dataset||e.target.dataset.form!=='setup')return;e.preventDefault();
-  const u=ui.setup,full=(u.name||'').trim()||'Estudante',c=cursoById(u.courseId);
-  if(!c){toast('Escolha o seu curso.');return}
+  const u=ui.setup,full=(u.name||'').trim()||'Estudante',c=CURSO;
   state.user.full=full;state.user.name=full.split(' ')[0];state.user.uni=c.uni;state.user.course=c.name;state.user.courseId=c.id;
-  state.nsem=c.nsem;state.currentSem=Math.min(+u.cur||1,c.nsem);seedCourse(c);state.setup=true;build();ui.semTab=ui.horSem=state.currentSem;ui.route='disciplinas';
+  state.nsem=c.nsem;state.currentSem=Math.min(+u.cur||1,c.nsem);state.user.courseId=c.id;seedCourse(c);state.setup=true;build();ui.semTab=ui.horSem=state.currentSem;ui.route='disciplinas';
   save();render();toast('Curso carregado: '+c.plan.length+' disciplinas.');
 });
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gnode')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
